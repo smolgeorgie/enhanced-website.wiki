@@ -16,8 +16,8 @@ To work out my sketch, I used Figma to give the idea I have in mind more detail 
 
 My navigation bar uses CSS to create an overlapping effect, making it functional even without JavaScript. This approach prioritizes accessibility (as shown in the video) and adheres to Progressive Enhancement principles. 
 
-Accessibility example: Keyboard users can also navigate and reveal the menu using the "tab" key.
-Progressive Enhancement: Still functions the same without JavaScript. 
+* Accessibility example: Keyboard users can also navigate and reveal the menu using the "tab" key.
+* Progressive Enhancement: Still functions the same without JavaScript. 
 
 https://github.com/smolgeorgie/enhances-website/assets/144005439/7f62e55e-2b37-4a5b-a40f-4ed6660d05e8
 
