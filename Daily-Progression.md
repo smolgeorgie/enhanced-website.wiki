@@ -14,7 +14,10 @@ To work out my sketch, I used Figma to give the idea I have in mind more detail 
 
 # 📆 17-04-24 PE Nav
 
-I have made some progress in my navigation, that will overlap my content. It's based with only CSS, so people can still use it while not using any JavaScript on their browser for whatever reason. This means Progressive Enhancement is used in its design and it's accessible (as shown in the video). Even though its just CSS, the 'tab' button on a keyboard, will highlight and reveal the hamburger menu
+My navigation bar uses CSS to create an overlapping effect, making it functional even without JavaScript. This approach prioritizes accessibility (as shown in the video) and adheres to Progressive Enhancement principles. 
+
+Accessibility example: Keyboard users can also navigate and reveal the menu using the "tab" key.
+Progressive Enhancement: Still functions the same without JavaScript. 
 
 https://github.com/smolgeorgie/enhances-website/assets/144005439/7f62e55e-2b37-4a5b-a40f-4ed6660d05e8
 
