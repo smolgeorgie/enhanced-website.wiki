@@ -12,3 +12,13 @@ To work out my sketch, I used Figma to give the idea I have in mind more detail 
 ![Figma_t6ICP49avU](https://github.com/smolgeorgie/enhances-website/assets/144005439/54e9b338-cec7-464a-9319-2a109dfdb3d5)
 
 
+# 📆 17-04-24 
+
+I have made some progress in my navigation, that will overlap my content. It's based with only CSS, so people can still use it while not using any JavaScript on their browser for whatever reason. This means Progressive Enhancement is used in its design. 
+
+
+https://github.com/smolgeorgie/enhances-website/assets/144005439/f4d9ab12-1884-471f-a327-e8d07b02c4c2
+
+
+
+
