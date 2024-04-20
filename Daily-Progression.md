@@ -22,6 +22,18 @@ My navigation bar uses CSS to create an overlapping effect, making it functional
 https://github.com/smolgeorgie/enhances-website/assets/144005439/7f62e55e-2b37-4a5b-a40f-4ed6660d05e8
 
 
+# 📆 20-04-24 Score
+
+I made a score section, where it adds up to +5 and can subtract to -5. That's also the limit I've set with JavaScript. I also used HTML buttons for this action. 
+
+What I want: create a POST route, so the client can change the SDGs score inside the dashboard.
+
+
+
+
+
+
+
 
 
 
