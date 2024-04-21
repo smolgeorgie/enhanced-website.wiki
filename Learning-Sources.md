@@ -2,6 +2,16 @@
 
 ## Is PE dead yet?
 
+
+This article argues that Progressive Enhancement (PE) is a valuable approach to web development, despite some misconceptions. Here's the gist:
+
+*PE isn't fancy extras - It's about ensuring a website works well for everyone, even with older browsers.
+*Imagine a skateboard analogy - A basic board (core functionality) works for everyone. Fancy features like handlebars (advanced features) can be added for those with compatible browsers.
+*PE doesn't mean more code - It can actually mean less by avoiding workarounds for older browsers.
+*Use JavaScript for what it's good at, not to force features that might not work everywhere.
+
+So, PE helps create websites that work well for everyone, no matter their tech setup.
+
 [Is PE dead yet? - YouTube](https://www.youtube.com/watch?v=mDf7OUJobJs)
 
 ## What is PE and what does it matter?
