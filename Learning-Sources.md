@@ -1,4 +1,4 @@
-# Progressing Enhancement
+# Progressive Enhancement
 
 [Is PE dead yet? - YouTube](https://www.youtube.com/watch?v=mDf7OUJobJs)
 
