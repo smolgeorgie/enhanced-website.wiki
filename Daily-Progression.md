@@ -60,6 +60,7 @@ app.post('/', (req, res) => {
 # 📆 23-04-24 Testing 
 
 To test my HTML, if everything is correct and works, I pulled it through the W3 HTML validator. 
+It seems I'm doing everything right :)
 
 [Click here to see the testing results](https://github.com/smolgeorgie/enhanced-website/wiki/Testing)
 
