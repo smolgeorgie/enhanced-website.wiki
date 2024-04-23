@@ -36,6 +36,26 @@ I made a score section, where it adds up to +5 and can subtract to -5. That's al
 What I want: create a POST route, so the client can change the SDGs score inside the dashboard.
 
 
+# 📆 22-04-24 Score POST route
+
+I made sure the +5 and -5 subtraction and adding were put within the server-side JavaScript. This I do, because I want the calculation be based on the user input (the SDG score). This is set up for now, but in the end, I want a GET-route from the actual database, Directus, into my webpage, so the actual scores can be changed and edited (POST-ed).  
+
+(Yes, I will change the name 'whatever', this is just the example)
+
+```js
+app.post('/', (req, res) => {
+    if (req.body.up && whatever < 5) {
+        whatever = whatever + 1;
+    } else if (!req.body.up && whatever > -5) {
+        whatever = whatever - 1;
+    }
+    res.redirect('/');
+});
+```
+
+
+
+
 
 
 
