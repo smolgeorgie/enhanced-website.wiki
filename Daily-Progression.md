@@ -62,6 +62,8 @@ app.post('/', (req, res) => {
 To test my HTML, if everything is correct and works, I pulled it through the W3 HTML validator. 
 It seems I'm doing everything right :)
 
+The stray </ main> tag is fixed. 
+
 [Click here to see the testing results](https://github.com/smolgeorgie/enhanced-website/wiki/Testing)
 
 
