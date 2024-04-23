@@ -1,4 +1,4 @@
-# 📆 14-04-24 Drawn ketch
+# 📆 14-04-24 Drawn sketch
 
 For my sketch of today, I made a new design that has something familiar with a backlog or progressive dashboard. My idea was to make something that saves all SDGs and which one to work with (in progression) or SDGs that are not fitting with that certain stakeholder. You can swap between stakeholders and separate DSGs or bind them together. 
 
