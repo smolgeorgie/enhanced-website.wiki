@@ -35,6 +35,9 @@ I made a score section, where it adds up to +5 and can subtract to -5. That's al
 
 What I want: create a POST route, so the client can change the SDGs score inside the dashboard.
 
+![chrome_lagwY4MkFa](https://github.com/smolgeorgie/enhanced-website/assets/144005439/af1bb790-52ed-4b90-8385-184a4693b7ef)
+
+
 
 # 📆 22-04-24 Score POST route
 
@@ -52,6 +55,15 @@ app.post('/', (req, res) => {
     res.redirect('/');
 });
 ```
+
+
+# 📆 23-04-24 Testing 
+
+To test my HTML, if everything is correct and works, I pulled it through the W3 HTML validator. 
+
+[Click here to see the testing results](https://github.com/smolgeorgie/enhanced-website/wiki/Testing#html-validator)
+
+
 
 
 
