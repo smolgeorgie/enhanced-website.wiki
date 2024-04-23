@@ -61,7 +61,7 @@ app.post('/', (req, res) => {
 
 To test my HTML, if everything is correct and works, I pulled it through the W3 HTML validator. 
 
-[Click here to see the testing results](https://github.com/smolgeorgie/enhanced-website/wiki/Testing#html-validator)
+[Click here to see the testing results](https://github.com/smolgeorgie/enhanced-website/wiki/Testing)
 
 
 
