@@ -33,11 +33,11 @@
 
 **This assignment is considered complete when:**
 
-[ ] You have designed and created a website using Node, Express, and EJS, and a REST API
-[ ] Your website is published online
-[ ] You have documented your process in the wiki
-[ ] You demonstrate that you have used various methods and techniques in the analysis phase to inventory what needs to be done
-[ ] You demonstrate that you have used various methods and techniques in the design phase to ensure that you know exactly what you need to build
-[ ] You demonstrate that you have used various server-side and client-side methods and techniques in the construction phase to realize the design
-[ ] You demonstrate that you have used various methods and techniques in the testing phase to test whether your website meets standards and is user-friendly
-[ ] You have used client-side JavaScript to enrich the interface
+[] You have designed and created a website using Node, Express, and EJS, and a REST API
+[] Your website is published online
+[] You have documented your process in the wiki
+[] You demonstrate that you have used various methods and techniques in the analysis phase to inventory what needs to be done
+[] You demonstrate that you have used various methods and techniques in the design phase to ensure that you know exactly what you need to build
+[] You demonstrate that you have used various server-side and client-side methods and techniques in the construction phase to realize the design
+[] You demonstrate that you have used various methods and techniques in the testing phase to test whether your website meets standards and is user-friendly
+[] You have used client-side JavaScript to enrich the interface
