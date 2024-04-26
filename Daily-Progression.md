@@ -31,9 +31,9 @@ First base code and design on mobile first.
 
 # 📆 20-04-24 Score
 
-I made a score section, where it adds up to +5 and can subtract to -5. That's also the limit I've set with JavaScript. I also used HTML buttons for this action. 
+I've built a scoring system for my SDG dashboard that lets users adjust their score between -5 and +5 using HTML buttons. Now I want to allow users to save these changes. To do that, I need to create a special route on my server called a POST route. This route acts like a dedicated mailbox for updates from my dashboard.  
 
-What I want: create a POST route, so the client can change the SDGs score inside the dashboard.
+These changes aren't permanent.  If a user refreshes the page, their score resets.  That's not ideal – I want users to be able to track their progress over time.
 
 ![chrome_lagwY4MkFa](https://github.com/smolgeorgie/enhanced-website/assets/144005439/af1bb790-52ed-4b90-8385-184a4693b7ef)
 
@@ -41,9 +41,11 @@ What I want: create a POST route, so the client can change the SDGs score inside
 
 # 📆 22-04-24 Score POST route
 
-I've built a scoring system for my SDG dashboard that lets users adjust their score between -5 and +5 using HTML buttons. Now I want to allow users to save these changes. To do that, I need to create a special route on my server called a POST route. This route acts like a dedicated mailbox for updates from my dashboard.  
+This JavaScript code I wrote creates a special route to handle updates to a score variable I called "whatever." This route activates whenever someone sends a POST request to the main page (/) of my application.
 
-These changes aren't permanent.  If a user refreshes the page, their score resets.  That's not ideal – I want users to be able to track their progress over time.
+The code acts as a listener waiting for updates from the dashboard. When a POST request arrives, it might carry data about the user's intention –  a property named "up" in the data suggests the user wants to increase the score. The code checks two things simultaneously: is there an "up" property, and is the current score less than the +5 limit I set? If both conditions are met, the code bumps up "whatever" by 1.
+
+On the other hand, if there's no "up" property (meaning the user wants to decrease) and the current score is above the -5 limit, the code decreases "whatever" by 1. This ensures the score stays within the allowed range.
 
 (Yes, I will change the name 'whatever', this is just the example)
 
