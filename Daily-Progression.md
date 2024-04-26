@@ -80,20 +80,18 @@ While the checkbox works with JavaScript enabled, it hinders PE because it doesn
 
 
 ```html
-        <nav>
-            <div class="logo">
-                <a href="index.html">Crossmar<span>X</span></a>
-            </div>
-            <input type="checkbox" id="menu-toggle" style="display: none;">
-            <label for="menu-toggle" class="menu-icon"
-                onclick="document.getElementById('menu-toggle').click()">&#9776;</label>
-            <ul class="menu">
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Skills</a></li>
-                <li><a href="#">Projects</a></li>
-                <li><a href="#">Connect</a></li>
-            </ul>
-        </nav>
+<nav>
+  <div class="logo">
+    <a href="index.html">Crossmar<span>X</span></a>
+  </div>
+  <label for="menu-toggle" class="menu-icon" onclick="toggleMenu()">&#9776;</label>
+  <ul class="menu">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Skills</a></li>
+    <li><a href="#">Projects</a></li>
+    <li><a href="#">Connect</a></li>
+  </ul>
+</nav>
 ```
 
 
