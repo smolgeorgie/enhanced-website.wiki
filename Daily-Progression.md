@@ -41,7 +41,7 @@ What I want: create a POST route, so the client can change the SDGs score inside
 
 # 📆 22-04-24 Score POST route
 
-I made sure the +5 and -5 subtraction and adding were put within the server-side JavaScript. This I do, because I want the calculation be based on the user input (the SDG score). This is set up for now, but in the end, I want a GET-route from the actual database, Directus, into my webpage, so the actual scores can be changed and edited (POST-ed).  
+I've built a scoring system for my SDG dashboard that lets users adjust their score between -5 and +5 using HTML buttons. Now I want to allow users to save these changes. To do that, I need to create a special route on my server called a POST route. This route acts like a dedicated mailbox for updates from my dashboard.  
 
 (Yes, I will change the name 'whatever', this is just the example)
 
