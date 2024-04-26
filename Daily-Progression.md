@@ -74,7 +74,9 @@ The stray </ main> tag is fixed.
 # 📆 24-04-24 Nav PE 2.0
 
 
-During class, the concept of Progressive Enhancement (PE) came up in relation to website design. It sparked a realization for me – my current navigation system relied on a checkbox for functionality. While the checkbox works with JavaScript enabled, it hinders PE because it doesn't provide a basic navigation experience without scripting. To address this and ensure accessibility for all users, I've implemented changes to the navigation. Additionally, I'm incorporating a fallback navigation menu within the footer for enhanced usability, regardless of a user's technical setup.
+During class, the concept of Progressive Enhancement (PE) came up in relation to website design. It sparked a realization for me – my current navigation system relied on a checkbox for functionality.
+
+While the checkbox works with JavaScript enabled, it hinders PE because it doesn't provide a basic navigation experience without scripting. To address this and ensure accessibility for all users, I've implemented changes to the navigation. Additionally, I'm incorporating a fallback navigation menu within the footer for enhanced usability, regardless of a user's technical setup.
 
 
 ```html
