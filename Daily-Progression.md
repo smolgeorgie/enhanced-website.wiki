@@ -71,6 +71,29 @@ The stray </ main> tag is fixed.
 [Click here to see the testing results](https://github.com/smolgeorgie/enhanced-website/wiki/Testing)
 
 
+# 📆 24-04-24 Nav PE 2.0
+
+
+During class, the concept of Progressive Enhancement (PE) came up in relation to website design. It sparked a realization for me – my current navigation system relied on a checkbox for functionality. While the checkbox works with JavaScript enabled, it hinders PE because it doesn't provide a basic navigation experience without scripting. To address this and ensure accessibility for all users, I've implemented changes to the navigation. Additionally, I'm incorporating a fallback navigation menu within the footer for enhanced usability, regardless of a user's technical setup.
+
+
+```html
+        <nav>
+            <div class="logo">
+                <a href="index.html">Crossmar<span>X</span></a>
+            </div>
+            <input type="checkbox" id="menu-toggle" style="display: none;">
+            <label for="menu-toggle" class="menu-icon"
+                onclick="document.getElementById('menu-toggle').click()">&#9776;</label>
+            <ul class="menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Skills</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Connect</a></li>
+            </ul>
+        </nav>
+```
+
 
 
 
