@@ -43,6 +43,8 @@ What I want: create a POST route, so the client can change the SDGs score inside
 
 I've built a scoring system for my SDG dashboard that lets users adjust their score between -5 and +5 using HTML buttons. Now I want to allow users to save these changes. To do that, I need to create a special route on my server called a POST route. This route acts like a dedicated mailbox for updates from my dashboard.  
 
+These changes aren't permanent.  If a user refreshes the page, their score resets.  That's not ideal – I want users to be able to track their progress over time.
+
 (Yes, I will change the name 'whatever', this is just the example)
 
 ```js
