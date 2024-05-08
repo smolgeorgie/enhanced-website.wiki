@@ -98,7 +98,7 @@ While the checkbox works with JavaScript enabled, it hinders PE because it doesn
 
 ## Building + testing 1
 
-As I hadn't fixed my navigation yet, I tried working on the EJS file, so I could load in all SDGS and fill in the filter with the right data and information, as I just hardcoded it. 
+Since the navigation wasn't complete yet, I decided to shift my focus to the EJS file. This allowed me to incorporate all the SDGs and populate the filter with the appropriate data, eliminating the need for the previous hardcoded approach.
 
 I ran through some problems, because at I first I tried working with fetch(apiUrl), creating a route that only shows the SDGs and scores from a specific stakeholders. Sadly, I couldn't make it work. Even with !!**_creating a filter route that's still hiding in my server EJS file_** as a comment :)
 
@@ -158,7 +158,7 @@ I finally got everything working as intended, only to discover my entire layout 
 ![layout scrollbar](https://github.com/smolgeorgie/enhanced-website/assets/144005439/df1bd738-425a-49a9-9ce4-508945370d1c)
 
 
-And, after resketching the design, I changed some class names to make it more 'visible', because I found the class names too similar and too chaotic. Now I could look at my css with more of an overview and found the problem quite fast. 2 classes were clashing, and I didn't use my overflow on the right class. And as you can imagine: The problem is solved!
+Taking another look at the design with fresh eyes helped me spot the problem. My class names were all jumbled up and hard to tell apart, making my CSS a mess. With a clearer picture in mind, fixing things was easy. I found two classes that were fighting with each other, and I forgot to use the overflow setting on the right one. Problem solved!
 
 ```css
 .scrollbar {
