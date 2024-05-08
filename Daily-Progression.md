@@ -153,9 +153,22 @@ I had some trouble with implementing the images(sdgs) as you can see below.
 
 I finally got everything working as intended, only to discover my entire layout had broken!  Strangely, the add-items class somehow ended up inside the **embedded code (<% %>)**, even though it functioned correctly before. Moving it outside the embedded code didn't resolve the issue. So, my intuition said: something is wrong with, or my CSS, or my html structure. Back to the drawing board I was. 
 
-**My sketch: **
+**My sketch**
 
 ![layout scrollbar](https://github.com/smolgeorgie/enhanced-website/assets/144005439/df1bd738-425a-49a9-9ce4-508945370d1c)
+
+
+And, after resketching the design, I changed some class names to make it more 'visible', because I found the class names too similar and too chaotic. Now I could look at my css with more of an overview and found the problem quite fast. 2 classes were clashing, and I didn't use my overflow on the right class. And as you can imagine: The problem is solved!
+
+```css
+.scrollbar {
+    margin: var(--content-border-margin);
+    max-height: 25rem;
+    overflow: auto;
+}
+```
+
+![opera_GT6xRonOlZ](https://github.com/smolgeorgie/enhanced-website/assets/144005439/ec5a9bdf-fd1f-4e0e-b898-c7fa33b28ae4)
 
 
 
