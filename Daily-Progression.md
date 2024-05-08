@@ -128,7 +128,7 @@ I ran through some problems, because at I first I tried working with fetch(apiUr
 
 By reusing the existing paths I had created, I was able to incorporate all the SDGs. This meant I could simply include all the SDGs and apply the same filtering logic I had previously hardcoded. This worked and put in srcset so it worked throughout all. 
 
-**What does it do? **
+**What does it do?**
 
 The browser examines the available options and picks the image that best fits the user's screen dimensions and resolution. This ensures that users on smaller devices, like phones, don't download unnecessarily large images that would slow down their browsing experience.
 
