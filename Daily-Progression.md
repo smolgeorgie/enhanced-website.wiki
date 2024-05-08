@@ -145,9 +145,10 @@ The browser examines the available options and picks the image that best fits th
                                 </picture>
 ```
 
-I had some trouble with implementing the images(sdgs), but I've managed to fix right away. 
+I had some trouble with implementing the images(sdgs) as you can see below. 
 
-![opera_GT6xRonOlZ](https://github.com/smolgeorgie/enhanced-website/assets/144005439/9b3674ab-1885-4ad3-9e7d-127bd1c96b72)
+![opera_eWmAT9FALQ](https://github.com/smolgeorgie/enhanced-website/assets/144005439/9435580b-71b2-4da4-b94f-8e8ee7a02c6e)
+
 
 
 
