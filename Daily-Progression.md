@@ -94,7 +94,60 @@ While the checkbox works with JavaScript enabled, it hinders PE because it doesn
 </nav>
 ```
 
+# 📆 08-05-24 Full week summary
 
+## Building + testing 1
+
+As I hadn't fixed my navigation yet, I tried working on the EJS file, so I could load in all SDGS and fill in the filter with the right data and information, as I just hardcoded it. 
+
+I ran through some problems, because at I first I tried working with fetch(apiUrl), creating a route that only shows the SDGs and scores from a specific stakeholders. Sadly, I couldn't make it work. Even with !!**_creating a filter route that's still hiding in my server EJS file_** as a comment :)
+
+
+```js
+// fetch('https://fdnd-agency.directus.app/items/hf_scores?fields=*,*.*,*.*.*&filter=%7B%22stakeholder_id%22:%221%22%7D')
+//     .then(response => {
+//         if (!response.ok) {
+//             throw new Error('Network response was not ok');
+//         }
+//         return response.json();
+//     })
+//     .then(data => {
+//         // Log all SDGs, Titles, and Scores
+//         data.forEach(item => {
+//             console.log('Score:', item.score);
+//             console.log('SDG:', item.sdg_id.title);
+//             console.log('Title:', item.sdg_id.title);
+//         });
+//     })
+//     .catch(error => {
+//         console.error('There has been a problem with your fetch operation:', error);
+//     });
+```
+
+## Building + testing 2
+
+By reusing the existing paths I had created, I was able to incorporate all the SDGs. This meant I could simply include all the SDGs and apply the same filtering logic I had previously hardcoded. This worked and put in srcset so it worked throughout all. 
+
+**What does it do? **
+
+The browser examines the available options and picks the image that best fits the user's screen dimensions and resolution. This ensures that users on smaller devices, like phones, don't download unnecessarily large images that would slow down their browsing experience.
+
+```html
+                                <picture class="sdg">
+                                    <source
+                                        srcset="https://fdnd-agency.directus.app/assets/<%= sdgs.icon %>?format=avif&eight=450&width=50"
+                                        type="image/avif">
+                                    <source
+                                        srcset="https://fdnd-agency.directus.app/assets/<%= sdgs.icon %>?format=webp&eight=450&width=50"
+                                        type="image/webp">
+                                    <img src="https://fdnd-agency.directus.app/assets/<%= sdgs.icon %>"
+                                        alt="<%= sdgs.title %>" class="sdgs-img">
+                                </picture>
+```
+
+I had some trouble with implementing the images(sdgs), but I've managed to fix right away. 
+
+![opera_GT6xRonOlZ](https://github.com/smolgeorgie/enhanced-website/assets/144005439/9b3674ab-1885-4ad3-9e7d-127bd1c96b72)
 
 
 
