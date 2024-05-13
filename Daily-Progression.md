@@ -171,6 +171,14 @@ Taking another look at the design with fresh eyes helped me spot the problem. My
 ![opera_GT6xRonOlZ](https://github.com/smolgeorgie/enhanced-website/assets/144005439/ec5a9bdf-fd1f-4e0e-b898-c7fa33b28ae4)
 
 
+# 📆 13-04-24 UML sketches
+
+For our dashboard design, we made an UML sketch. 
+
+![IMG_9378](https://github.com/smolgeorgie/enhanced-website/assets/144005439/7107b092-fe79-4860-b2a3-bda3289e37c0)
+
+
+
 
 
 
